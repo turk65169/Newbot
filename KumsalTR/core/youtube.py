@@ -143,7 +143,7 @@ class YouTube:
             else:
                 ydl_opts = {
                     **base_opts,
-                    "format": "bestaudio[ext=webm][acodec=opus]",
+                    "format": "bestaudio/best",
                 }
 
             try:
